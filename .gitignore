@@ -1,0 +1,49 @@
+# Dibuat otomatis oleh Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Hasil build
+/[Bb]uild/
+/[Bb]uilds/
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# File editor kode
+.vs/
+.vscode/
+.idea/
+.gradle/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Laporan error Unity
+sysinfo.txt
+crashlytics-build.properties
+
+# Sampah sistem
+.DS_Store
+__MACOSX/
+Thumbs.db
+desktop.ini
+
+# Cadangan lama
+/Assets/Backup~/
+/Cadangan-*/
